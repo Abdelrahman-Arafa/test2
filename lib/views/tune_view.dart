@@ -13,7 +13,7 @@ class TuneView extends StatelessWidget {
     TuneModel(color:  Color(0xff0096c7), sound: 'note4.wav'),
     TuneModel(color:  Color(0xff0077b6), sound: 'note5.wav'),
     TuneModel(color:  Color(0xff023e8a), sound: 'note6.wav'),
-     TuneModel(color:  Color(0xff03045e), sound: 'note7.wav'),
+     TuneModel(color:  Color.fromARGB(255, 57, 59, 189), sound: 'note7.wav'),
   ];
   @override
   Widget build(BuildContext context) {
